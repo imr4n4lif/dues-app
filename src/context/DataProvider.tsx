@@ -249,7 +249,7 @@ export function DataProvider({ children }: { children: React.ReactNode }) {
           if (!alreadyPrompted) {
             await IntentLauncher.startActivityAsync(
               IntentLauncher.ActivityAction.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS,
-              { data: 'package:com.dues.app' }
+              { data: 'package:com.gapsit.dues.app' }
             );
           }
           await setExtraFlag('batteryDialogShown', true);

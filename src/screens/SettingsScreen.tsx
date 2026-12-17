@@ -114,7 +114,7 @@ export function SettingsScreen({ navigation }: Props) {
         try {
           await IntentLauncher.startActivityAsync(
             IntentLauncher.ActivityAction.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS,
-            { data: 'package:com.dues.app' }
+            { data: 'package:com.gapsit.dues.app' }
           );
           await setExtraFlag('batteryDialogShown', true);
         } catch {}
